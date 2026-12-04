@@ -46,6 +46,8 @@ RUN npm run build
 
 RUN composer install --no-interaction --optimize-autoloader --no-dev
 
+RUN php artisan migrate
+
 # Expose port 9000 and start php-fpm server
 EXPOSE 8000
 #CMD ["php-fpm"]
